@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "naam": "Smartphone",
+    "categorie": "Elektronica",
+    "verkoopprijs": 299.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg"
+  },
+  {
+    "id": 2,
+    "naam": "Laptop 15 inch",
+    "categorie": "Elektronica",
+    "verkoopprijs": 799.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/18105/pexels-photo.jpg"
+  },
+  {
+    "id": 3,
+    "naam": "Bluetooth koptelefoon",
+    "categorie": "Audio",
+    "verkoopprijs": 59.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/3394650/pexels-photo-3394650.jpeg"
+  },
+  {
+    "id": 4,
+    "naam": "Mechanisch toetsenbord",
+    "categorie": "Computer accessoires",
+    "verkoopprijs": 89.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/841228/pexels-photo-841228.jpeg"
+  },
+  {
+    "id": 5,
+    "naam": "LED monitor 24 inch",
+    "categorie": "Elektronica",
+    "verkoopprijs": 149.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/1714208/pexels-photo-1714208.jpeg"
+  },
+  {
+    "id": 6,
+    "naam": "Gaming muis",
+    "categorie": "Computer accessoires",
+    "verkoopprijs": 45.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/2115256/pexels-photo-2115256.jpeg"
+  },
+  {
+    "id": 7,
+    "naam": "Webcam HD",
+    "categorie": "Computer accessoires",
+    "verkoopprijs": 39.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/4145190/pexels-photo-4145190.jpeg"
+  },
+  {
+    "id": 8,
+    "naam": "Draadloze speaker",
+    "categorie": "Audio",
+    "verkoopprijs": 79.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/63703/pexels-photo-63703.jpeg"
+  },
+  {
+    "id": 9,
+    "naam": "USB-C Hub",
+    "categorie": "Computer accessoires",
+    "verkoopprijs": 29.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/4526414/pexels-photo-4526414.jpeg"
+  },
+  {
+    "id": 10,
+    "naam": "Tablet 10 inch",
+    "categorie": "Elektronica",
+    "verkoopprijs": 249.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/1334597/pexels-photo-1334597.jpeg"
+  },
+  {
+    "id": 11,
+    "naam": "Smartwatch",
+    "categorie": "Wearables",
+    "verkoopprijs": 199.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/437037/pexels-photo-437037.jpeg"
+  },
+  {
+    "id": 12,
+    "naam": "Externe SSD 1TB",
+    "categorie": "Opslag",
+    "verkoopprijs": 119.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/2582937/pexels-photo-2582937.jpeg"
+  },
+  {
+    "id": 13,
+    "naam": "Gaming stoel",
+    "categorie": "Meubels",
+    "verkoopprijs": 229.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/777001/pexels-photo-777001.jpeg"
+  },
+  {
+    "id": 14,
+    "naam": "Microfoon USB",
+    "categorie": "Audio",
+    "verkoopprijs": 69.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/1649771/pexels-photo-1649771.jpeg"
+  },
+  {
+    "id": 15,
+    "naam": "Router WiFi 6",
+    "categorie": "Netwerk",
+    "verkoopprijs": 99.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/4218546/pexels-photo-4218546.jpeg"
+  },
+  {
+    "id": 16,
+    "naam": "4K Action Camera",
+    "categorie": "Camera",
+    "verkoopprijs": 179.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/2115257/pexels-photo-2115257.jpeg"
+  },
+  {
+    "id": 17,
+    "naam": "E-reader",
+    "categorie": "Elektronica",
+    "verkoopprijs": 129.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/159866/books-book-pages-read-literature-159866.jpeg"
+  },
+  {
+    "id": 18,
+    "naam": "Powerbank 20000mAh",
+    "categorie": "Accessoires",
+    "verkoopprijs": 49.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/4526407/pexels-photo-4526407.jpeg"
+  },
+  {
+    "id": 19,
+    "naam": "Drone met camera",
+    "categorie": "Elektronica",
+    "verkoopprijs": 499.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/442587/pexels-photo-442587.jpeg"
+  },
+  {
+    "id": 20,
+    "naam": "LED bureaulamp",
+    "categorie": "Verlichting",
+    "verkoopprijs": 35.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/112811/pexels-photo-112811.jpeg"
+  },
+  {
+    "id": 21,
+    "naam": "Printer all-in-one",
+    "categorie": "Kantoor",
+    "verkoopprijs": 139.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/159711/books-bookstore-book-reading-159711.jpeg"
+  },
+  {
+    "id": 22,
+    "naam": "Gaming headset",
+    "categorie": "Audio",
+    "verkoopprijs": 89.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/3945659/pexels-photo-3945659.jpeg"
+  },
+  {
+    "id": 23,
+    "naam": "Mini projector",
+    "categorie": "Elektronica",
+    "verkoopprijs": 159.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/799137/pexels-photo-799137.jpeg"
+  },
+  {
+    "id": 24,
+    "naam": "NAS opslagserver",
+    "categorie": "Opslag",
+    "verkoopprijs": 349.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/325229/pexels-photo-325229.jpeg"
+  },
+  {
+    "id": 25,
+    "naam": "Ergonomische bureaustoel",
+    "categorie": "Meubels",
+    "verkoopprijs": 189.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/1957478/pexels-photo-1957478.jpeg"
+  },
+  {
+    "id": 26,
+    "naam": "Grafische tablet",
+    "categorie": "Design",
+    "verkoopprijs": 109.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/4348404/pexels-photo-4348404.jpeg"
+  },
+  {
+    "id": 27,
+    "naam": "Bluetooth toetsenbord",
+    "categorie": "Computer accessoires",
+    "verkoopprijs": 55.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/1772123/pexels-photo-1772123.jpeg"
+  },
+  {
+    "id": 28,
+    "naam": "USB microfoon arm",
+    "categorie": "Audio",
+    "verkoopprijs": 42.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/3783471/pexels-photo-3783471.jpeg"
+  },
+  {
+    "id": 29,
+    "naam": "Curved gaming monitor",
+    "categorie": "Elektronica",
+    "verkoopprijs": 329.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/791557/pexels-photo-791557.jpeg"
+  },
+  {
+    "id": 30,
+    "naam": "Docking station",
+    "categorie": "Computer accessoires",
+    "verkoopprijs": 89.0,
+    "btw_percent": 21,
+    "afbeelding_url": "https://images.pexels.com/photos/2582937/pexels-photo-2582937.jpeg"
+  }
+]
