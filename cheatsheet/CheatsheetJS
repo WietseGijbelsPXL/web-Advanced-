@@ -1,0 +1,303 @@
+/*****************************************************************
+ * STRING METHODS
+ *****************************************************************/
+
+const text = " Hello World "
+
+// Remove whitespace from start/end
+text.trim()
+// "Hello World"
+
+// Convert case
+text.toLowerCase()
+text.toUpperCase()
+
+// Check if string contains text
+text.includes("World")
+// true
+
+// Check start/end
+text.startsWith(" Hello")
+text.endsWith(" ")
+
+// Replace text
+text.replace("World", "JS")
+// " Hello JS "
+
+// Replace all occurrences
+"apple apple".replaceAll("apple", "banana")
+
+// Split into array
+"apple,banana,orange".split(",")
+// ["apple", "banana", "orange"]
+
+// Get character
+text.charAt(1)
+text[1]
+
+// Get part of string
+text.slice(1, 6)
+// "Hello"
+
+// Find position
+text.indexOf("World")
+// 7
+
+// Repeat string
+"Hi ".repeat(3)
+// "Hi Hi Hi "
+
+// String length
+text.length
+
+
+
+/*****************************************************************
+ * ARRAY METHODS
+ *****************************************************************/
+
+const fruits = [
+  "Apple",
+  "Banana",
+  "Orange"
+]
+
+// Add to end
+fruits.push("Mango")
+
+// Remove from end
+fruits.pop()
+
+// Add to beginning
+fruits.unshift("Pear")
+
+// Remove from beginning
+fruits.shift()
+
+// Check if value exists
+fruits.includes("Apple")
+
+// Find index
+fruits.indexOf("Banana")
+
+// Join array into string
+fruits.join(", ")
+// "Apple, Banana, Orange"
+
+// Create subset
+fruits.slice(0, 2)
+// ["Apple", "Banana"]
+
+// Modify array
+fruits.splice(1, 1)
+// Removes 1 item at index 1
+
+// Reverse array
+fruits.reverse()
+
+// Sort array
+fruits.sort()
+
+// Array length
+fruits.length
+
+
+
+/*****************************************************************
+ * ARRAY ITERATION METHODS
+ * (MOST IMPORTANT ONES)
+ *****************************************************************/
+
+const users = [
+  { id: 1, name: "John", age: 25 },
+  { id: 2, name: "Jane", age: 30 },
+  { id: 3, name: "Bob", age: 20 }
+]
+
+
+// =============================================================
+// forEach()
+// Loop through array
+// =============================================================
+
+users.forEach(user => {
+  console.log(user.name)
+})
+
+
+// =============================================================
+// map()
+// Transform every item
+// =============================================================
+
+const names = users.map(user => user.name)
+
+// ["John", "Jane", "Bob"]
+
+
+// =============================================================
+// filter()
+// Keep matching items
+// =============================================================
+
+const adults = users.filter(
+  user => user.age >= 25
+)
+
+
+// =============================================================
+// find()
+// Return first match
+// =============================================================
+
+const john = users.find(
+  user => user.id === 1
+)
+
+
+// =============================================================
+// some()
+// At least one matches
+// =============================================================
+
+const hasAdult = users.some(
+  user => user.age >= 18
+)
+
+
+// =============================================================
+// every()
+// All match
+// =============================================================
+
+const allAdults = users.every(
+  user => user.age >= 18
+)
+
+
+// =============================================================
+// reduce()
+// Build a single value
+// =============================================================
+
+const totalAge = users.reduce(
+  (sum, user) => sum + user.age,
+  0
+)
+
+
+// =============================================================
+// sort()
+// Sort values
+// =============================================================
+
+users.sort(
+  (a, b) => a.age - b.age
+)
+
+
+
+/*****************************************************************
+ * OBJECT METHODS
+ *****************************************************************/
+
+const user = {
+  name: "John",
+  age: 25
+}
+
+// Keys
+Object.keys(user)
+// ["name", "age"]
+
+// Values
+Object.values(user)
+// ["John", 25]
+
+// Key/value pairs
+Object.entries(user)
+
+// Check property exists
+user.hasOwnProperty("name")
+
+// Merge objects
+const updatedUser = {
+  ...user,
+  age: 26
+}
+
+
+
+/*****************************************************************
+ * NUMBER METHODS
+ *****************************************************************/
+
+const price = 12.345
+
+// Fixed decimals
+price.toFixed(2)
+// "12.35"
+
+// Convert string -> number
+Number("123")
+
+// Parse integer
+parseInt("123px")
+
+// Parse float
+parseFloat("12.34px")
+
+// Check if number
+isNaN("abc")
+// true
+
+// Random number
+Math.random()
+
+// Round
+Math.round(4.7)
+
+// Round down
+Math.floor(4.7)
+
+// Round up
+Math.ceil(4.1)
+
+// Largest
+Math.max(1, 5, 3)
+
+// Smallest
+Math.min(1, 5, 3)
+
+
+
+/*****************************************************************
+ * MOST USED IN REAL PROJECTS
+ *****************************************************************/
+
+// Strings
+str.trim()
+str.includes()
+str.replace()
+str.split()
+str.toLowerCase()
+
+// Arrays
+arr.map()
+arr.filter()
+arr.find()
+arr.some()
+arr.every()
+arr.reduce()
+arr.forEach()
+
+// Objects
+Object.keys()
+Object.values()
+Object.entries()
+
+// Utility
+Math.random()
+Math.floor()
+Number()
+parseInt()

@@ -1,0 +1,357 @@
+<!-- =========================================================
+   VUE 3 CHEATSHEET
+   Most Common Directives + Composition API Functions
+   ========================================================= -->
+
+<script setup>
+// =========================================================
+// IMPORTS
+// =========================================================
+
+import {
+  ref,
+  reactive,
+  computed,
+  watch,
+  watchEffect,
+  onMounted,
+  onUnmounted,
+  nextTick
+} from 'vue'
+
+// =========================================================
+// ref()
+// Reactive primitive values
+// Access with .value in JavaScript
+// =========================================================
+
+const count = ref(0)
+const name = ref('John')
+
+// Example function
+function increment() {
+  count.value++
+}
+
+// =========================================================
+// reactive()
+// Reactive objects
+// No .value needed
+// =========================================================
+
+const user = reactive({
+  firstName: 'John',
+  lastName: 'Doe',
+  age: 25
+})
+
+// =========================================================
+// computed()
+// Derived values that update automatically
+// =========================================================
+
+const fullName = computed(() => {
+  return `${user.firstName} ${user.lastName}`
+})
+
+// =========================================================
+// watch()
+// Run code when a specific value changes
+// =========================================================
+
+watch(count, (newValue, oldValue) => {
+  console.log(`Count changed from ${oldValue} to ${newValue}`)
+})
+
+// Watch multiple values
+watch([name, count], ([newName, newCount]) => {
+  console.log('Name:', newName)
+  console.log('Count:', newCount)
+})
+
+// =========================================================
+// watchEffect()
+// Automatically tracks dependencies used inside
+// =========================================================
+
+watchEffect(() => {
+  console.log('Current count:', count.value)
+})
+
+// =========================================================
+// Lifecycle Hooks
+// =========================================================
+
+onMounted(() => {
+  console.log('Component mounted')
+})
+
+onUnmounted(() => {
+  console.log('Component unmounted')
+})
+
+// =========================================================
+// nextTick()
+// Wait for DOM updates after state changes
+// =========================================================
+
+async function updateAndWait() {
+  count.value++
+
+  await nextTick()
+
+  console.log('DOM has been updated')
+}
+
+// =========================================================
+// Event Handlers
+// =========================================================
+
+function submitForm() {
+  console.log('Form submitted')
+}
+
+function toggleVisibility() {
+  isVisible.value = !isVisible.value
+}
+
+// =========================================================
+// Example Data
+// =========================================================
+
+const isLoggedIn = ref(true)
+const isVisible = ref(true)
+
+const fruits = [
+  'Apple',
+  'Banana',
+  'Orange',
+  'Strawberry'
+]
+
+const imageUrl =
+  'https://picsum.photos/200'
+
+const rawHtml =
+  '<strong>This is bold HTML</strong>'
+</script>
+
+<template>
+
+  <!-- =====================================================
+       v-text
+       Replaces inner text
+       ===================================================== -->
+  <h2 v-text="'v-text Example'"></h2>
+
+  <!-- =====================================================
+       Interpolation
+       Most common way to display data
+       ===================================================== -->
+  <p>Name: {{ name }}</p>
+  <p>Count: {{ count }}</p>
+
+  <!-- =====================================================
+       v-model
+       Two-way data binding
+       ===================================================== -->
+  <h2>v-model</h2>
+
+  <input
+    v-model="name"
+    placeholder="Enter your name"
+  >
+
+  <p>Hello {{ name }}</p>
+
+  <hr>
+
+  <!-- =====================================================
+       v-bind (:)
+       Dynamic attributes
+       ===================================================== -->
+  <h2>v-bind</h2>
+
+  <img
+    :src="imageUrl"
+    alt="Example image"
+  >
+
+  <!-- Dynamic class -->
+  <div
+    :class="{ active: count > 5 }"
+  >
+    Dynamic class example
+  </div>
+
+  <hr>
+
+  <!-- =====================================================
+       v-on (@)
+       Event handling
+       ===================================================== -->
+  <h2>v-on</h2>
+
+  <button @click="increment">
+    Increment
+  </button>
+
+  <button @click="toggleVisibility">
+    Toggle Visibility
+  </button>
+
+  <!-- Event modifier -->
+  <form @submit.prevent="submitForm">
+    <button type="submit">
+      Submit Form
+    </button>
+  </form>
+
+  <hr>
+
+  <!-- =====================================================
+       v-if / v-else-if / v-else
+       Adds/removes elements from DOM
+       ===================================================== -->
+  <h2>v-if</h2>
+
+  <p v-if="user.age >= 18">
+    Adult
+  </p>
+
+  <p v-else-if="user.age >= 13">
+    Teenager
+  </p>
+
+  <p v-else>
+    Child
+  </p>
+
+  <hr>
+
+  <!-- =====================================================
+       v-show
+       Hides with CSS display:none
+       Element remains in DOM
+       ===================================================== -->
+  <h2>v-show</h2>
+
+  <p v-show="isVisible">
+    You can hide/show me
+  </p>
+
+  <hr>
+
+  <!-- =====================================================
+       v-for
+       Loop through arrays
+       Always use :key
+       ===================================================== -->
+  <h2>v-for</h2>
+
+  <ul>
+    <li
+      v-for="(fruit, index) in fruits"
+      :key="fruit"
+    >
+      {{ index }} - {{ fruit }}
+    </li>
+  </ul>
+
+  <hr>
+
+  <!-- =====================================================
+       computed()
+       ===================================================== -->
+  <h2>computed</h2>
+
+  <p>Full Name: {{ fullName }}</p>
+
+  <hr>
+
+  <!-- =====================================================
+       v-html
+       Renders raw HTML
+       Use only with trusted content
+       ===================================================== -->
+  <h2>v-html</h2>
+
+  <div v-html="rawHtml"></div>
+
+  <hr>
+
+  <!-- =====================================================
+       v-once
+       Render only once
+       Never updates afterwards
+       ===================================================== -->
+  <h2 v-once>
+    This text never updates
+  </h2>
+
+  <hr>
+
+  <!-- =====================================================
+       v-pre
+       Skip Vue compilation
+       Shows raw template syntax
+       ===================================================== -->
+  <div v-pre>
+    {{ this_will_not_be_evaluated }}
+  </div>
+
+  <hr>
+
+  <!-- =====================================================
+       Conditional Button Example
+       ===================================================== -->
+  <h2>Login Example</h2>
+
+  <button v-if="isLoggedIn">
+    Logout
+  </button>
+
+  <button v-else>
+    Login
+  </button>
+
+</template>
+
+<!-- =========================================================
+     defineProps()
+     (Used in child components)
+     =========================================================
+
+<script setup>
+const props = defineProps({
+  title: String,
+  age: Number
+})
+</script>
+
+<template>
+  <h1>{{ props.title }}</h1>
+</template>
+
+========================================================= -->
+
+<!-- =========================================================
+     defineEmits()
+     (Used in child components)
+     =========================================================
+
+<script setup>
+const emit = defineEmits(['save'])
+
+function saveData() {
+  emit('save')
+}
+</script>
+
+<template>
+  <button @click="saveData">
+    Save
+  </button>
+</template>
+
+========================================================= -->
